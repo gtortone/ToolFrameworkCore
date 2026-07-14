@@ -72,7 +72,7 @@ function(collect_header_dirs return_list)
     set(${return_list} ${_dirs} PARENT_SCOPE)
 endfunction()
 
-file(COPY ${PROJECT_SOURCE_DIR}/configfiles DESTINATION ${PROJECT_BINARY_DIR}/)
+#file(COPY ${PROJECT_SOURCE_DIR}/configfiles DESTINATION ${PROJECT_BINARY_DIR}/)
 
 collect_header_dirs(header_list)
 include_directories(${header_list})

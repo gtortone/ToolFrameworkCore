@@ -6,3 +6,9 @@ tempinclude/*.h
 lib/*.so
 main
 build*/
+stage*/
+
+DataModel/*
+UserTools/*
+configfiles/*
+src/*
